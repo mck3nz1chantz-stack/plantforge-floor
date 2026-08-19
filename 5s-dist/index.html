@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c1210" />
+  <title>5S Anchor</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <header class="top">
+    <button type="button" id="nav-back" class="nav-back" hidden aria-label="Back to OpsHome" title="Back to OpsHome">←</button>
+    <div class="brand">
+      <strong>5S Anchor</strong>
+      <span id="place">Standalone</span>
+    </div>
+    <span id="cell-chip" class="cell-chip" hidden></span>
+    <div class="chrome-end">
+      <span id="role-chip" class="role-chip" hidden></span>
+      <button type="button" id="apps-btn" class="apps-btn" hidden aria-expanded="false" aria-controls="floor-app-dir">Apps</button>
+      <a id="opshome" class="opshome" hidden href="#" title="OpsHome — return to cell directory">OpsHome</a>
+      <div id="floor-app-dir" class="floor-app-dir" hidden role="menu" aria-label="Apps at this cell"></div>
+    </div>
+  </header>
+  <main>
+    <p class="hint" id="hint">Audit / red-tag this place. Return with OpsHome.</p>
+    <section>
+      <h2>This run</h2>
+      <div class="row">
+        <button type="button" class="btn primary" id="btn-audit">Start audit</button>
+        <button type="button" class="btn" id="btn-redtag">Red tag</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </section>
+    <section>
+      <h2>Log</h2>
+      <ul id="log" class="list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

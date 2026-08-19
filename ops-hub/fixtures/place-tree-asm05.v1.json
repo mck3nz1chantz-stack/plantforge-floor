@@ -1,0 +1,42 @@
+{
+  "schema": "PlaceTree.v1",
+  "areaId": "cell-asm05",
+  "areaLabel": "ASM05",
+  "stations": [
+    {
+      "stationId": "st-vista",
+      "stationLabel": "Vista",
+      "status": "approved",
+      "proposedBy": "user-kenzi",
+      "approvedBy": "user-wtl",
+      "methods": [
+        { "methodId": "m-vista-build", "methodLabel": "Vista build", "source": "timetrack" },
+        { "methodId": "m-vista-pack", "methodLabel": "Vista pack", "source": "timetrack" }
+      ]
+    },
+    {
+      "stationId": "st-open-supports",
+      "stationLabel": "Open Supports",
+      "status": "approved",
+      "proposedBy": "user-kenzi",
+      "approvedBy": "user-wtl",
+      "methods": []
+    },
+    {
+      "stationId": "st-eames",
+      "stationLabel": "Eames",
+      "status": "approved",
+      "proposedBy": "user-kenzi",
+      "approvedBy": "user-wtl",
+      "methods": []
+    },
+    {
+      "stationId": "st-misc",
+      "stationLabel": "Misc",
+      "status": "approved",
+      "proposedBy": "user-kenzi",
+      "approvedBy": "user-wtl",
+      "methods": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Floor-demo required files (relative to each app's serve root).
+# ensure-demo-apps.py + local_app_serve.py: missing, empty, dataless, or HTTP ≠ 200
+# is NOT healthy. Do not open the browser. Do not treat / 200 as enough.
+#
+# Recover named files (GitHub / live Pages / one file from iCloud-OLD).
+# Do not re-run a full studio copy from Desktop. Do not zip *-iCloud-OLD.
+# Never bind OpsHub to :8768.
+
+opshub-floor:                 # :8770  this folder
+  index.html
+  opshub.js
+  opshub.css
+  assets/Mockshopfloorlayout.jpg
+
+timetrack:                    # :8771  ~/ChantzMedia/ChantzMediaProjects/TimeTrack
+  TimeTrackv4.html
+  timetrack-v4.js
+  index.html
+
+# Redo-ok apps — only the static entry if a dist/ exists.
+5s-anchor:                    # :5175
+  index.html
+
+moms-app:                     # :5176
+  index.html
+
+ftq-app:                      # :5177
+  index.html

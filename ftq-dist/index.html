@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c1210" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>FTQ — First-Time Quality</title>
+  <link rel="stylesheet" href="ftq.css" />
+</head>
+<body>
+  <header class="top">
+    <button type="button" id="nav-back" class="nav-back" hidden aria-label="Back to OpsHome" title="Back to OpsHome">←</button>
+    <div class="brand">
+      <strong>FTQ</strong>
+      <span id="place">171st · Assembly · ASM55</span>
+    </div>
+    <span id="cell-chip" class="cell-chip" hidden></span>
+    <div class="chrome-end">
+      <span id="role-chip" class="role-chip" hidden></span>
+      <label class="role">
+        <span class="sr">Role</span>
+        <select id="role" aria-label="Role">
+          <option value="operator">OPERATOR</option>
+          <option value="tmo">TMO</option>
+          <option value="wtl">WTL</option>
+          <option value="admin">ADMIN</option>
+        </select>
+      </label>
+      <button type="button" id="apps-btn" class="apps-btn" hidden aria-expanded="false" aria-controls="floor-app-dir">Apps</button>
+      <a id="opshome" class="opshome" hidden href="#" title="OpsHome — return to cell directory">OpsHome</a>
+      <div id="floor-app-dir" class="floor-app-dir" hidden role="menu" aria-label="Apps at this cell"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="lock" aria-label="Station">
+      <p class="hint">Locked station — log here. Count is this calendar day.</p>
+      <div class="stations" id="stations"></div>
+    </section>
+
+    <section aria-label="Log defect">
+      <h2>Log</h2>
+      <div class="codes" id="codes"></div>
+      <label class="note">
+        Note
+        <input id="note" type="text" maxlength="160" placeholder="optional" />
+      </label>
+    </section>
+
+    <section id="trip" class="trip" hidden>
+      <h2>Threshold</h2>
+      <p id="trip-copy"></p>
+      <div class="row">
+        <a id="to-mom" class="btn primary" href="#">Open MOM report</a>
+        <a id="to-5s" class="btn" href="#">5S red tag</a>
+      </div>
+    </section>
+
+    <section aria-label="Today">
+      <h2>Today</h2>
+      <ul id="today" class="list"></ul>
+    </section>
+  </main>
+  <p id="status" class="status" role="status"></p>
+  <script src="ftq.js"></script>
+</body>
+</html>

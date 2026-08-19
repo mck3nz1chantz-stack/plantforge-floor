@@ -1,0 +1,58 @@
+127.0.0.1 - - [19/Aug/2026 04:55:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:55:40] "GET /index.html HTTP/1.1" 200 -
+192.168.0.12 - - [19/Aug/2026 04:55:40] "GET / HTTP/1.1" 200 -
+192.168.0.12 - - [19/Aug/2026 04:56:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:47] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26view%3Darea%26cellId%3Dcell-asm05&role=supervisor&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:47] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:47] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:47] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 04:56:47] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:08] "GET /?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:08] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:08] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:08] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:22:08] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:53] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:58:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:47:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:48:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:48:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:49:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:53:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:53:34] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8780%2F%3Fview%3Darea%26cell%3DASM05%26cellId%3Dcell-asm05%26layer%3D5s&role=supervisor&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:53:34] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:53:34] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:58:11] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:49:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:57:27] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:24] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea&role=supervisor&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:24] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:24] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:24] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 18:58:24] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 19:27:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:09] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea%26layer%3D5s&role=supervisor&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:09] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:09] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:09] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:27:09] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 19:39:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:22] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea%26workspaceId%3Ddemo-golden-asm05%26layer%3D5s&role=supervisor&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:22] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:22] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:22] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:39:22] "GET /favicon.ico HTTP/1.1" 404 -

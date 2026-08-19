@@ -1,0 +1,665 @@
+127.0.0.1 - - [06/Aug/2026 18:28:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:28:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:32:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:32:39] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [06/Aug/2026 18:32:39] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [06/Aug/2026 18:32:39] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:32:39] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:32:39] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 18:32:39] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Aug/2026 18:36:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:36:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:36:38] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [06/Aug/2026 18:36:38] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 18:36:38] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 18:36:38] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Aug/2026 19:33:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:33:39] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:34:35] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:34:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:34:35] "GET /DEMO_SCRIPT.md HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:04] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:04] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:37] "GET /?cell=ASM55&cellId=cell-asm55 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:37] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /?cell=ASM55&cellId=cell-asm55 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Aug/2026 19:41:39] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 19:41:39] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Aug/2026 19:41:44] "GET /?cell=ASM55&cellId=cell-asm55&view=hub HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:41:44] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /?cell=ASM55&cellId=cell-asm55&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Aug/2026 19:54:03] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 19:54:03] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [06/Aug/2026 19:54:56] "GET /?cell=ASM05&cellId=cell-asm05&layer=stdwork&view=hub HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:56] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:56] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:56] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:56] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [06/Aug/2026 19:54:56] code 404, message File not found
+127.0.0.1 - - [06/Aug/2026 19:54:56] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [07/Aug/2026 21:59:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2026 21:59:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 08:12:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 08:12:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 08:14:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 08:30:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 09:50:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 09:50:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 09:59:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:07:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:09:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:10:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:13:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:13:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:13:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Aug/2026 10:13:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Aug/2026 19:23:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Aug/2026 19:24:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Aug/2026 19:24:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Aug/2026 19:24:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Aug/2026 19:24:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Aug/2026 17:16:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Aug/2026 17:16:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Aug/2026 21:15:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Aug/2026 21:15:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [10/Aug/2026 21:15:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 15:52:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 15:52:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 15:52:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 18:06:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 18:17:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 18:17:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 18:17:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 18:17:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 18:17:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 19:23:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 19:23:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 19:27:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 19:41:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 19:41:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 20:30:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Aug/2026 20:30:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 16:22:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 16:22:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 16:22:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 18:11:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 18:11:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 19:28:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Aug/2026 19:28:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:09:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:09:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:35:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:35:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:35:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [13/Aug/2026 17:51:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2026 17:21:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2026 17:21:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2026 19:40:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2026 19:40:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2026 19:40:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 08:32:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 08:32:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 08:32:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 09:34:36] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 09:34:36] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 10:59:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 10:59:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:00:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:00:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:00:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:00:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:00:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:00:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 11:03:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:14:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:14:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:45:05] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:45:05] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:45:14] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:45:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 13:46:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 20:48:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Aug/2026 20:48:25] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Aug/2026 08:54:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Aug/2026 08:54:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:51:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:51:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:55:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:55:35] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:55:35] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:55:35] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [17/Aug/2026 14:55:35] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 14:55:35] code 404, message File not found
+127.0.0.1 - - [17/Aug/2026 14:55:35] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [17/Aug/2026 15:54:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:54:55] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:54:55] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:54:55] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:54:55] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:54:55] code 404, message File not found
+127.0.0.1 - - [17/Aug/2026 15:54:55] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [17/Aug/2026 15:55:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:55:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:55:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:55:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:55:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:55:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 15:55:56] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 17:20:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [17/Aug/2026 17:39:53] "GET / HTTP/1.1" 200 -
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1297, in <module>
+    exec(code, run_globals)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1297, in <module>
+    test(
+    test(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1252, in test
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1252, in test
+    with ServerClass(addr, HandlerClass) as httpd:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 452, in __init__
+    with ServerClass(addr, HandlerClass) as httpd:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 452, in __init__
+    self.server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1295, in server_bind
+    self.server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1295, in server_bind
+    return super().server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 138, in server_bind
+    return super().server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 138, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 466, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 466, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 48] Address already in use
+    self.socket.bind(self.server_address)
+OSError: [Errno 48] Address already in use
+127.0.0.1 - - [18/Aug/2026 13:53:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:53:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:54:00] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:54:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:54:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 13:54:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 14:58:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 14:58:55] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:50:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:53:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:56:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:56:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:58:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:40:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:40:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:40:34] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:09:41] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET /opshub.css HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:09:41] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:09:41] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:10:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET /opshub.css HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:11:43] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:11:43] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:11:43] "HEAD /opshub.css HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:11:43] "HEAD /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:09] "HEAD /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:09] "HEAD /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:21] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:21] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:21] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:21] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:12:21] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:12:21] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /opshub.css HTTP/1.1" 200 -
+Exception occurred during processing of request from ('127.0.0.1', 54429)
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54431)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54437)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /opshub.css HTTP/1.1" 200 -
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54439)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:23:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:45] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:45] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54448)
+127.0.0.1 - - [18/Aug/2026 18:23:45] "GET /opshub.css HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+127.0.0.1 - - [18/Aug/2026 18:23:45] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54450)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:27:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:27:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:27:37] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55039)
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /opshub.css HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55041)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 19:10:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55449)
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /opshub.css HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55451)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 19:11:18] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:18] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:18] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:11:18] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:26:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:26:51] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:26:51] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:26:51] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:26:51] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:26:52] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:26:52] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:28:32] "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:32] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:28:32] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:28:32] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:31:23] "GET /?cell=ASM55&cellId=cell-asm55 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:31:24] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:31:24] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:31:24] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:31:24] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:31:24] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:31:24] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:34:16] "GET /?cell=ASM05&cellId=cell-asm05&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:34:16] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:34:16] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:34:16] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:39:01] "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:39:02] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:39:02] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:39:02] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:02] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:40:18] "GET /?cell=ASM05&cellId=cell-asm05&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:40:18] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:40:18] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:40:18] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:40:18] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:40:18] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:40:18] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:57:29] "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:29] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:29] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:29] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:29] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:29] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:57:29] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56966)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /opshub.css HTTP/1.1" 200 -
+Exception occurred during processing of request from ('127.0.0.1', 57010)
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57012)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------

@@ -1,0 +1,96 @@
+127.0.0.1 - - [18/Aug/2026 15:55:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:55:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:55:31] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:55:31] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:56:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:56:36] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:56:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:56:56] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:56:56] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:56:56] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:57:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:57:04] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:57:04] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:57:04] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:57:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:57:11] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:58:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:58:40] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 15:58:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:58:40] Request timed out: TimeoutError(60, 'Operation timed out')
+127.0.0.1 - - [18/Aug/2026 17:47:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:07] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:07] "HEAD /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:07] "HEAD /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:19] "GET /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:19] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 17:47:19] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 17:47:19] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:09:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:28] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:28] "GET /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:09:28] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:09:28] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:15:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:15:21] "GET /?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:15:21] "GET /ftq.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:15:21] "GET /ftq.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:15:21] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:15:21] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.12 - - [18/Aug/2026 21:06:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:55:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:55:40] "GET /index.html HTTP/1.1" 200 -
+192.168.0.12 - - [19/Aug/2026 04:55:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:21] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:59] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:59] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:59] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:59] "GET /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:59] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 10:47:59] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:54] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:47:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:48:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:48:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:49:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:55:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:55:48] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8780%2F%3Fview%3Darea%26cell%3DASM05%26cellId%3Dcell-asm05%26layer%3D5s&role=tmo&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:55:48] "GET /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:55:48] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:58:11] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:49:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:57:27] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:20] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea%26layer%3D5s&role=tmo&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:20] "GET /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:20] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:20] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:27:20] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 19:27:33] "GET /?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea%26layer%3D5s&role=tmo&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:33] "GET /ftq.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:33] "GET /ftq.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:27:33] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:27:33] "GET /favicon.ico HTTP/1.1" 404 -

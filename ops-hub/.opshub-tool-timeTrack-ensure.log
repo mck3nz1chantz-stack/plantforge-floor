@@ -1,0 +1,1088 @@
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+Traceback (most recent call last):
+    return _run_code(code, main_globals, None,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    exec(code, run_globals)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1297, in <module>
+    test(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1252, in test
+    return _run_code(code, main_globals, None,
+    with ServerClass(addr, HandlerClass) as httpd:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 452, in __init__
+    exec(code, run_globals)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1297, in <module>
+    self.server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1295, in server_bind
+    test(
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1252, in test
+    return super().server_bind()
+    with ServerClass(addr, HandlerClass) as httpd:
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 138, in server_bind
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 452, in __init__
+    socketserver.TCPServer.server_bind(self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 466, in server_bind
+    self.server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 1295, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 48] Address already in use
+    return super().server_bind()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 138, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 466, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 48] Address already in use
+127.0.0.1 - - [18/Aug/2026 15:56:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 15:56:38] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50598)
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50608)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 205, in copyfileobj
+    buf = fsrc_read(length)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 205, in copyfileobj
+    buf = fsrc_read(length)
+TimeoutError: [Errno 60] Operation timed out
+TimeoutError: [Errno 60] Operation timed out
+----------------------------------------
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:01:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:13] "HEAD /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:13] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:13] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:13] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:01:14] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:01:14] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:01:17] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 18:01:19] "HEAD /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:02:16] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 18:02:16] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 18:02:18] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 18:06:58] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 18:10:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:38] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54433)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /timetrack-v4.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54442)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+127.0.0.1 - - [18/Aug/2026 18:23:39] "GET /index.html HTTP/1.1" 200 -
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 18:40:35] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55044)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:11:07] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55454)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /TimeTrackv4.html?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=tmo&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:22] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:28:23] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:28:23] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:28:23] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /assets/tt-logo.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /assets/tt-mark.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:33:28] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:33:31] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /TimeTrackv4.html?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=tmo&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /assets/tt-logo.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /assets/tt-mark.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:19] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:39:21] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /TimeTrackv4.html?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /assets/tt-mark.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /assets/tt-logo.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 19:57:40] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 19:57:42] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:09:28] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 56969)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57023)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:10:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:45] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:45] "GET /timetrack-v4.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57030)
+127.0.0.1 - - [18/Aug/2026 20:10:45] "GET /index.html HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.12', 57034)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57136)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26view%3Darea%26cellId%3Dcell-asm05&role=tmo&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:41:45] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:41:46] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:55:56] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:56] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26view%3Dstation%26cellId%3Dcell-asm05%26station%3DVista&role=tmo&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&station=st-vista&stationLabel=Vista&method=m-vista-build&methodLabel=Vista+build HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:57] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:55:57] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:55:57] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:55:58] "GET /sw.js HTTP/1.1" 304 -
+192.168.0.12 - - [18/Aug/2026 21:06:23] "HEAD /TimeTrackv4.html HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:00] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:00] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F192.168.0.12%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Dstation%26station%3DVista&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin&station=st-vista&stationLabel=Vista&method=m-vista-build&methodLabel=Vista+build HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:00] "GET /manifest.json HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:00] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:00] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:00] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:03] code 404, message File not found
+192.168.0.19 - - [18/Aug/2026 21:09:03] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.19 - - [19/Aug/2026 04:41:00] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:41:00] "GET /TimeTrackv4.html?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F192.168.0.12%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:41:01] "GET /manifest.json HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:41:01] "GET /assets/tt-mark.svg HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:41:01] "GET /assets/tt-logo.svg HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:41:01] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:42:33] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49265)
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49266)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49388)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+----------------------------------------
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+Exception occurred during processing of request from ('127.0.0.1', 49387)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 08:21:57] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:57] "GET /TimeTrackv4.html?plant=plant-local&area=ASM55&cell=ASM55&areaId=cell-asm55&cellId=cell-asm55&areaLabel=ASM55&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM55%26cellId%3Dcell-asm55%26view%3Darea&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:57] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:57] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:57] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:21:58] "GET /sw.js HTTP/1.1" 304 -
+10.188.234.87 - - [19/Aug/2026 11:35:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET /timetrack-v4.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51865)
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 11:54:24] "GET /index.html HTTP/1.1" 200 -
+Exception occurred during processing of request from ('127.0.0.1', 51866)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26layer%3Dstdwork%26_r%3D1787153585379%26view%3Darea&role=admin&mapLayer=stdwork&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /assets/tt-logo.svg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /assets/tt-mark.svg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 11:56:32] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:56:34] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:56:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:56:53] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51959)
+127.0.0.1 - - [19/Aug/2026 11:56:53] "GET /timetrack-v4.js HTTP/1.1" 200 -
+Traceback (most recent call last):
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 11:56:53] "GET /index.html HTTP/1.1" 200 -
+Exception occurred during processing of request from ('127.0.0.1', 51960)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+Traceback (most recent call last):
+BrokenPipeError: [Errno 32] Broken pipe
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 11:58:08] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:47:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:48:12] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:48:12] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:30] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:30] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8780%2F%3Fview%3Darea%26cell%3DASM05%26cellId%3Dcell-asm05%26layer%3D5s&role=tmo&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:30] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:30] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:30] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:30] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 13:52:31] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 13:58:11] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET /timetrack-v4.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54715)
+127.0.0.1 - - [19/Aug/2026 15:22:52] "GET /index.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54716)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54797)
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET /timetrack-v4.js HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54798)
+127.0.0.1 - - [19/Aug/2026 15:23:48] "GET /index.html HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55271)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3F_r%3Dconnectgui%26cell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea&role=tmo&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:02] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:03] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:03] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:03] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 15:36:03] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 15:36:03] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 15:36:03] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 18:13:41] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 18:13:47] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 18:49:30] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:50:02] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:50:02] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:50:02] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 18:50:04] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 18:57:27] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:14] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61001)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 18:58:14] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea&role=tmo&mapLayer=layout&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&placeStations=Vista%3Aapproved%2COpen+Supports%3Aapproved%2CEames%3Aapproved%2CMisc%3Aapproved HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:14] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:14] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:14] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 18:58:15] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:32:19] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:32:19] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Dstation%26station%3DVista&role=admin&mapLayer=layout&userId=user-admin&userName=Admin+Demo&allCells=1&sessionRole=admin&station=st-vista&stationLabel=Vista&method=m-vista-build&methodLabel=Vista+build&placeStations=Vista%3Aapproved%2COpen+Supports%3Aapproved%2CEames%3Aapproved%2CMisc%3Aapproved HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:32:19] "GET /assets/tt-logo.svg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:32:19] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:32:19] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:32:19] "GET /assets/tt-mark.svg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:32:20] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:32:20] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 19:32:20] "GET /icons/icon-192.svg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:32:22] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:39:06] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea&role=tmo&userId=user-tmo-kenzi&userName=Kenzi&sessionRole=tmo&placeStations=Vista%3Aapproved%2COpen+Supports%3Aapproved%2CEames%3Aapproved%2CMisc%3Aapproved HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:06] "GET /assets/tt-logo.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /assets/tt-mark.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /sw.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /timetrack-v4.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /icons/icon-192.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /icons/icon-512.svg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /__offline-data__/snapshot.json HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 19:39:07] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:39:56] "GET /TimeTrackv4.html?plant=plant-local&area=ASM05&cell=ASM05&areaId=cell-asm05&cellId=cell-asm05&areaLabel=ASM05&source=opshub&workspaceId=demo-golden-asm05&workspaceKind=demo&returnUrl=http%3A%2F%2F127.0.0.1%3A8770%2F%3Fcell%3DASM05%26cellId%3Dcell-asm05%26view%3Darea%26workspaceId%3Ddemo-golden-asm05%26layer%3D5s&role=supervisor&mapLayer=5s&userId=user-tmo-kenzi&userName=Kenzi&allowedCells=ASM05%2CASM55&sessionRole=tmo&start=audit HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:39:56] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:39:56] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:39:58] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:48:04] "GET /TimeTrackv4.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:48:04] "GET /timetrack-v4.js?v=4.2.1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 19:48:04] "GET /sw.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 19:48:06] "GET /sw.js HTTP/1.1" 304 -

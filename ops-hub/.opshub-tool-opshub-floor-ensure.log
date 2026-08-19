@@ -1,0 +1,1445 @@
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:10:44] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.12', 57032)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:10:45] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /opshub.css HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57131)
+127.0.0.1 - - [18/Aug/2026 20:14:50] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+Exception occurred during processing of request from ('127.0.0.1', 57133)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+----------------------------------------
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:14:52] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:14:52] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:14:52] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:52] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:14:52] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:14:52] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:15:19] "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:15:19] "GET /tools.json HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.19', 61340)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.19', 61348)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:21:03] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:03] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:03] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:03] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:03] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 57328)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:21:12] "GET /lan.json HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.12', 57333)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 20:21:19] "GET /?_r=field1 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:19] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:19] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:19] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:19] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:19] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:21:19] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:21:36] "GET /?_r=field2 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:36] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:21:56] "GET /lan.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:22:09] "GET /opshub.js?x=1 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /?cell=ASM55&cellId=cell-asm55&view=map HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /lan.json?ts=1787099035731 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:23:55] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:23:55] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:24:01] "GET /lan.json?ts=1787099041186 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:24:01] "GET /lan.json?ts=1787099041186 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /?cell=ASM05&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /lan.json?ts=1787100013591 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:13] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:40:13] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:40:49] "GET /lan.json?ts=1787100049908 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:13] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:18] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:37] "GET /opshub.js?bust=1787100097 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:41:39] "GET /lan.json?ts=1787100099768 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:49] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:41:49] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:41:49] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:41:49] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:41:49] "GET /lan.json?ts=1787100109069 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] code 404, message File not found
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /lan.json?ts=1787100121323 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:01] "GET /lan.json?ts=1787100121500 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:13] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:42:13] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:42:13] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:42:13] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:42:13] "GET /lan.json?ts=1787100133714 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:03] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:03] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:03] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:03] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:55:03] "GET /lan.json?ts=1787100903649 HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:56:00] "GET /?cell=ASM05&view=station&cellId=cell-asm05&station=Open%20Supports HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:56:00] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:56:00] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [18/Aug/2026 20:56:00] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [18/Aug/2026 20:56:00] "GET /lan.json?ts=1787100960731 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.19', 61423)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.19', 61428)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.19', 61434)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+127.0.0.1 - - [18/Aug/2026 21:05:33] "GET / HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.12', 58580)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('192.168.0.12', 58584)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 1400, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             directory=args.directory)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 453, in handle_one_request
+    self.raw_requestline = self.rfile.readline(65537)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+OSError: [Errno 57] Socket is not connected
+----------------------------------------
+192.168.0.12 - - [18/Aug/2026 21:06:23] "HEAD / HTTP/1.1" 200 -
+192.168.0.12 - - [18/Aug/2026 21:06:43] "HEAD / HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:08:46] "GET / HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:08:46] "GET /opshub.css HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:08:46] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:08:46] "GET /opshub.js HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:08:46] "GET /tools.json HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:08:46] code 404, message File not found
+192.168.0.19 - - [18/Aug/2026 21:08:46] "GET /favicon.ico HTTP/1.1" 404 -
+192.168.0.19 - - [18/Aug/2026 21:09:29] "GET /?cell=ASM05&cellId=cell-asm05&view=station&station=Vista HTTP/1.1" 200 -
+192.168.0.19 - - [18/Aug/2026 21:09:30] "GET /tools.json HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:40:19] "GET /tools.json HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:40:21] "GET /?cell=ASM05&cellId=cell-asm05&view=station&station=Vista HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:40:21] "GET /opshub.css HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:40:21] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:40:21] "GET /opshub.js HTTP/1.1" 304 -
+192.168.0.19 - - [19/Aug/2026 04:40:21] "GET /tools.json HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:41:36] "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+192.168.0.19 - - [19/Aug/2026 04:41:36] "GET /tools.json HTTP/1.1" 200 -
+192.168.0.12 - - [19/Aug/2026 04:55:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:27] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:27] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:56:27] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:27] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:27] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:27] "GET /lan.json?ts=1787129787682 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:53] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:56:53] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:56:53] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:56:53] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:56:53] "GET /lan.json?ts=1787129813954 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:57:01] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:57:01] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:57:01] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:57:01] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:57:01] "GET /lan.json?ts=1787129821512 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:57:30] "GET /?cell=ASM05&view=area&cellId=cell-asm05 HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:57:30] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:57:30] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 04:57:30] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 04:57:30] "GET /lan.json?ts=1787129850956 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49257)
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:20] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49259)
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 08:05:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49382)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 49385)
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:05:30] "GET /lan.json?ts=1787141130424 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET /lan.json?ts=1787141698817 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:14:58] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:14:58] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:20:59] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:20:59] "GET /lan.json?ts=1787142059023 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:50] "GET /?cell=ASM05&cellId=cell-asm05&view=map HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:50] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:21:50] "GET /lan.json?ts=1787142110530 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:05] "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:05] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:05] "GET /lan.json?ts=1787142125644 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:11] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:11] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:11] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:11] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:22:11] "GET /lan.json?ts=1787142131388 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /?cell=ASM05&cellId=cell-asm05&view=map HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:23:09] "GET /lan.json?ts=1787142189282 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:22] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /?cell=ASM05&cellId=cell-asm05&view=map HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 08:23:37] "GET /lan.json?ts=1787142217950 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /?cell=ASM05&cellId=cell-asm05&view=area HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /lan.json?ts=1787150873314 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:47:53] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 10:47:53] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 10:48:30] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 10:48:30] "GET /lan.json?ts=1787150910828 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:40] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:40] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:40] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:40] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:40] "GET /lan.json?ts=1787153020103 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:23:40] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 11:23:40] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 11:31:08] "GET /?cell=ASM05&cellId=cell-asm05&view=stations HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:31:09] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:31:09] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:31:09] "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:31:09] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:31:09] "GET /lan.json?ts=1787153469035 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:31:09] code 404, message File not found
+127.0.0.1 - - [19/Aug/2026 11:31:09] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [19/Aug/2026 11:32:08] "GET /lan.json?ts=1787153528679 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:32:08] "GET /lan.json?ts=1787153528680 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:32:15] "GET /lan.json?ts=1787153535845 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:32:47] "GET /lan.json?ts=1787153567596 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:33:05] "GET /?cell=ASM05&cellId=cell-asm05&layer=stdwork&_r=1787153585379 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:33:05] "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:33:05] "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - - [19/Aug/2026 11:33:05] "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:33:05] "GET /lan.json?ts=1787153585437 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:33:07] "GET /lan.json?ts=1787153587463 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:33:07] "GET /lan.json?ts=1787153587463 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:35:12] "GET / HTTP/1.1" 200 -
+10.188.234.87 - - [19/Aug/2026 11:35:12] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:45:42] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:45:42] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:45:42] "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51632)
+127.0.0.1 - - [19/Aug/2026 11:45:42] "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - - [19/Aug/2026 11:45:42] "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+----------------------------------------
+BrokenPipeError: [Errno 32] Broken pipe
+Exception occurred during processing of request from ('127.0.0.1', 51634)
+----------------------------------------
+Traceback (most recent call last):
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 660, in __init__
+    super().__init__(*args, **kwargs)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 434, in handle
+    self.handle_one_request()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 422, in handle_one_request
+    method()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 667, in do_GET
+    self.copyfile(f, self.wfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/http/server.py", line 867, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/shutil.py", line 208, in copyfileobj
+    fdst_write(buf)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51639)
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51641)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+----------------------------------------
+127.0.0.1 - "GET /lan.json HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+10.188.234.87 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787154355835 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&layer=stdwork&_r=1787153585379&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787154528113 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787154531169 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787154531169 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51863)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&layer=stdwork&_r=1787153585379&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787155000429 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 51957)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787157549944 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET / HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787157550223 HTTP/1.1" 200 -
+127.0.0.1 - "HEAD /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787160144037 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&layer=stdwork&_r=1787153585379&view=map HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787160831597 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787160833084 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787160833084 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=map HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787160932370 HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=map&cell=ASM05&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787161251244 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=map&cell=ASM05&cellId=cell-asm05 HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /phone-share.json?ts=1787161327956 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787161506538 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787161506538 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=hub&cell=ASM05&cellId=cell-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787161536359 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=area&cell=ASM05&cellId=cell-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /?view=area&cell=ASM05&cellId=cell-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=area&cell=ASM05&cellId=cell-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=area&cell=ASM05&cellId=cell-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=area&cell=ASM05&cellId=cell-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&layer=stdwork&_r=1787153585379&view=map HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787166668841 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /phone-share.json?ts=1787166672877 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787166672877 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787166675044 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54711)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54713)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787167374716 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787167414970 HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787167414986 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+----------------------------------------
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+Exception occurred during processing of request from ('127.0.0.1', 54793)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 54795)
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 362, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 721, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 766, in __init__
+    self.handle()
+    ~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 485, in handle
+    self.handle_one_request()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 473, in handle_one_request
+    method()
+    ~~~~~~^^
+  File "/Users/kenzi/ChantzMedia/ChantzMediaLauncher/scripts/lib/local_app_serve.py", line 752, in do_GET
+    super().do_GET()
+    ~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 728, in do_GET
+    self.copyfile(f, self.wfile)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/http/server.py", line 931, in copyfile
+    shutil.copyfileobj(source, outputfile)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/shutil.py", line 257, in copyfileobj
+    fdst_write(buf)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/socketserver.py", line 845, in write
+    self._sock.sendall(b)
+    ~~~~~~~~~~~~~~~~~~^^^
+ConnectionResetError: [Errno 54] Connection reset by peer
+----------------------------------------
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /?_r=connectgui HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168059945 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787168059976 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?_r=connectgui HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168060143 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168060145 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?_r=connectgui HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168114152 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787168114160 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?_r=connectgui HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168142069 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168142073 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168155652 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168155652 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168155667 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168155667 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=area&cell=ASM05 HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168166919 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168166923 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168248178 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787168248197 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168250974 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168250975 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168250999 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168250999 HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168253007 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168253015 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168265568 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787168265610 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?_r=loginedit HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787168838281 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787168838307 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787169007931 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787169007977 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787169008177 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787169008180 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787169131758 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787169131783 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787169615762 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787169615778 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787169722412 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787169722447 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787172986057 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787172986096 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?view=hub HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787173048332 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787173048336 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787174014541 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787174014565 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787180252002 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787180252132 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787180297149 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787180297160 HTTP/1.1" 200 -
+127.0.0.1 - "GET / HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787181549713 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787181549749 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787182018023 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787182018039 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&view=area&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787182031061 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787182031067 HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787182036504 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787182036509 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM55&cellId=cell-asm55&view=area HTTP/1.1" 200 -
+127.0.0.1 - "GET /assets/Mockshopfloorlayout.jpg HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 200 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787182331499 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /lan.json?ts=1787182331519 HTTP/1.1" 200 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&view=area&placeTree=%7B%22schema%22%3A%22PlaceTree.v1%22%2C%22areaId%22%3A%22ASM05%22%2C%22areaLabel%22%3A%22ASM05%22%2C%22workspaceId%22%3A%22demo-golden-asm05%22%2C%22stations%22%3A%5B%7B%22stationId%22%3A%22st-vista%22%2C%22stationLabel%22%3A%22Vista%22%2C%22status%22%3A%22approved%22%2C%22methods%22%3A%5B%5D%7D%2C%7B%22stationId%22%3A%22st-open-supports%22%2C%22stationLabel%22%3A%22Open+Supports%22%2C%22status%22%3A%22approved%22%2C%22methods%22%3A%5B%5D%7D%2C%7B%22stationId%22%3A%22st-eames%22%2C%22stationLabel%22%3A%22Eames%22%2C%22status%22%3A%22approved%22%2C%22methods%22%3A%5B%5D%7D%2C%7B%22stationId%22%3A%22st-misc%22%2C%22stationLabel%22%3A%22Misc%22%2C%22status%22%3A%22approved%22%2C%22methods%22%3A%5B%5D%7D%5D%7D&workspaceId=demo-golden-asm05 HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787182760086 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787182760102 HTTP/1.1" 200 -
+127.0.0.1 - code 404, message File not found
+127.0.0.1 - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - "GET /?cell=ASM05&cellId=cell-asm05&view=area&workspaceId=demo-golden-asm05&layer=5s HTTP/1.1" 200 -
+127.0.0.1 - "GET /opshub.css HTTP/1.1" 304 -
+127.0.0.1 - "GET /opshub.js HTTP/1.1" 304 -
+127.0.0.1 - "GET /tools.json HTTP/1.1" 200 -
+127.0.0.1 - "GET /phone-share.json?ts=1787183292296 HTTP/1.1" 200 -
+127.0.0.1 - "GET /lan.json?ts=1787183292310 HTTP/1.1" 200 -

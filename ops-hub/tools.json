@@ -1,0 +1,66 @@
+{
+  "schema": "OpsHubTools.v1",
+  "updatedAt": "2026-07-24",
+  "tools": [
+    {
+      "id": "timetrack",
+      "displayName": "TimeTrack",
+      "oneLiner": "Complete time study for this cell → feeds staffing math",
+      "href": "http://127.0.0.1:8771/TimeTrackv4.html",
+      "hrefCloud": "https://timetrack-eve.pages.dev/",
+      "status": "active",
+      "icon": "⏱",
+      "goldenPath": 1,
+      "note": "Open OpsHub Floor Map.command static-serves TimeTrack on :8771 (not :8769 Context Hub / not :8768 Arch)"
+    },
+    {
+      "id": "staffing",
+      "displayName": "OpsMap · Staff",
+      "oneLiner": "Demand → ops needed → place operators by station",
+      "href": "internal:staffing",
+      "status": "active",
+      "icon": "👥",
+      "goldenPath": 2
+    },
+    {
+      "id": "5s-anchor",
+      "displayName": "5S Anchor",
+      "oneLiner": "Area audit · red tags for this cell",
+      "href": "http://127.0.0.1:5175/",
+      "status": "demo",
+      "icon": "5",
+      "goldenPath": 3,
+      "pathHint": "/app?area=",
+      "note": "Demo: Open OpsHub Floor Map.command serves 5SAnchor/dist on :5175 (not Vite). Rebuild after code changes."
+    },
+    {
+      "id": "moms-app",
+      "displayName": "M.O.M.'s App",
+      "oneLiner": "Open issues board for this cell",
+      "href": "http://127.0.0.1:5176/",
+      "status": "demo",
+      "icon": "⚠",
+      "goldenPath": 4,
+      "queryView": "open",
+      "note": "Demo: Open OpsHub Floor Map.command serves MomsApp/dist on :5176 (not Vite). Rebuild after code changes."
+    },
+    {
+      "id": "ftq-app",
+      "displayName": "FTQ",
+      "oneLiner": "First-time quality · defect capture",
+      "href": "http://127.0.0.1:5177/",
+      "status": "demo",
+      "icon": "✓",
+      "goldenPath": 5,
+      "note": "Demo: Open OpsHub Floor Map / Open FTQ serves FtqApp/dist on :5177 (not Vite). Rebuild after code changes."
+    },
+    {
+      "id": "cellhealth",
+      "displayName": "CellHealth",
+      "oneLiner": "KPI pack · FTQ · OR% · UPLH · LV%",
+      "href": null,
+      "status": "planned",
+      "icon": "▤"
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c1210" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>OpsHub — Plant Floor</title>
+  <link rel="stylesheet" href="opshub.css" />
+</head>
+<body>
+  <!-- Phase 2: studio default is AppHub plantforge; this shell is floor-map demo only -->
+  <div id="studio-path-banner" role="region" aria-label="Studio path" style="
+    background:#1a2744;color:#e8eefc;padding:0.55rem 0.85rem;font:0.82rem/1.35 ui-sans-serif,system-ui,sans-serif;
+    border-bottom:1px solid rgba(255,255,255,0.1);display:flex;flex-wrap:wrap;gap:0.5rem 1rem;align-items:center;
+  ">
+    <strong style="letter-spacing:0.02em">Floor map demo</strong>
+    <span style="opacity:0.85">Studio industrial apps → AppHub plantforge (not this map).</span>
+    <a href="http://127.0.0.1:8767/?family=plantforge" style="color:#7eb6ff;font-weight:600">Open AppHub · plantforge</a>
+    <span style="opacity:0.55;font-size:0.75rem">:8768 = Architecture Map · map demo :8770</span>
+  </div>
+  <header class="app-header" id="app-header">
+    <div class="header-lead">
+    <button type="button" id="btn-back" class="icon-btn" hidden aria-label="Back to map" title="Back">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+    <div class="brand">
+      <span class="brand-title">OpsHub <span id="opshub-version" class="opshub-version">v0.9.0</span></span>
+      <span class="brand-sub" id="brand-sub">Plant Floor</span>
+      <button type="button" id="workspace-badge" class="workspace-badge demo" title="Data workspace — open Admin → Data" aria-label="Current data workspace">
+        DEMO
+      </button>
+    </div>
+    <button type="button" id="btn-field" class="btn-phone-cta" title="Phone / field test" aria-label="Phone and field test">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+        <rect x="7" y="2" width="10" height="20" rx="2"/>
+        <path d="M11 18h2" stroke-linecap="round"/>
+      </svg>
+      <span class="btn-phone-cta-label">Phone</span>
+    </button>
+    </div>
+    <div class="header-actions" id="header-actions">
+    <!-- Auth E: notifications bell — stays on the bar -->
+    <button type="button" id="btn-notif" class="icon-btn notif-btn" hidden title="Notifications" aria-label="Notifications" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M13.73 21a2 2 0 0 1-3.46 0" stroke-linecap="round"/>
+      </svg>
+      <span id="notif-badge" class="notif-badge" hidden>0</span>
+    </button>
+    <button type="button" id="btn-menu" class="icon-btn header-menu-btn" hidden title="Menu" aria-label="Menu" aria-expanded="false" aria-controls="header-drawer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <div id="header-drawer" class="header-drawer" hidden>
+    <button type="button" id="session-chip" class="session-chip" hidden title="Signed-in user" aria-label="Session">
+      <span id="session-chip-label">—</span>
+    </button>
+    <button type="button" id="btn-sign-out" class="btn btn-ghost session-signout" hidden>Sign out</button>
+    <label class="ws-quick-wrap" for="ws-quick-select">
+      <span class="drawer-label">Demo rack</span>
+      <select id="ws-quick-select" class="ws-quick-select" aria-label="Switch demo workspace"></select>
+    </label>
+    <button type="button" id="btn-define-cells" class="icon-btn" aria-pressed="false" title="Define cells on map" aria-label="Define cells on map">
+      <!-- Polygon / draw cell — only shown on shop map -->
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M4 8l4-4h8l4 4v8l-4 4H8l-4-4V8z" stroke-linejoin="round"/>
+        <path d="M9 12h6M12 9v6" stroke-linecap="round"/>
+      </svg>
+      <span class="drawer-label">Define cells</span>
+    </button>
+    <button type="button" id="btn-report-bug" class="icon-btn" title="Report bug" aria-label="Report bug">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M12 8v5M12 16h.01" stroke-linecap="round"/>
+      </svg>
+      <span class="drawer-label">Report bug</span>
+    </button>
+    <button type="button" id="btn-admin" class="icon-btn" title="Settings" aria-label="Settings" data-label="settings">
+      <!-- Classic gear — Settings (Admin floor / data) -->
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/>
+        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/>
+      </svg>
+      <span class="drawer-label">Settings</span>
+    </button>
+    </div>
+    </div>
+  </header>
+
+  <!-- LOGIN (mock roster) -->
+  <section id="view-login" class="view" aria-label="Sign in">
+    <div class="login-wrap">
+      <h1 class="login-title">OpsHub sign-in</h1>
+      <div class="login-field-card" id="login-field-card">
+        <strong>Phone</strong>
+        <p class="help" id="login-lan-hint" style="margin:0.35rem 0 0.5rem">Home Wi‑Fi: open the LAN :8780 URL after Phone Share is running. Guest isolation needs a live HTTPS link from Terminal — never an old trycloudflare bookmark.</p>
+        <code class="field-url" id="login-lan-url">…</code>
+        <div class="row-actions" style="margin-top:0.55rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary" id="btn-login-copy-lan">Copy phone URL</button>
+          <button type="button" class="btn" id="btn-login-open-field">Field tools</button>
+        </div>
+      </div>
+      <p class="login-sub">
+        Mock pilot login. Tap a user (PIN optional). Map cells follow your area assignment.
+        <strong>Guest operator</strong> can still open M.O.M. request path &amp; 5S op audit.
+      </p>
+      <div id="login-user-list" class="login-user-list" role="list"></div>
+      <div class="login-pin-row" id="login-pin-row" hidden>
+        <label for="login-pin">PIN</label>
+        <input type="password" id="login-pin" inputmode="numeric" maxlength="8" autocomplete="one-time-code" placeholder="••••" />
+        <button type="button" class="btn btn-primary" id="btn-login-confirm">Sign in</button>
+      </div>
+      <p class="login-hint" id="login-hint" hidden></p>
+      <div class="login-guest-row">
+        <button type="button" class="btn" id="btn-guest-operator">Continue as kiosk operator (no PIN)</button>
+      </div>
+      <p class="help login-demo-pins">
+        Demo PIN for everyone: <code>0000</code> · Admin · TMO Kenzi (ASM05+55) · TMO Alex (ASM55) · Op Demo
+      </p>
+    </div>
+  </section>
+
+  <!-- AREA OF EXPERTISE (O1) — after sign-in for assigned-cell roles -->
+  <section id="view-area-pick" class="view" aria-label="Pick area of expertise">
+    <div class="login-wrap area-pick-wrap">
+      <h1 class="login-title">Pick your area</h1>
+      <p class="login-sub" id="area-pick-sub">
+        Choose the cell you own today. Tools and the map stay locked to this area until you change it.
+      </p>
+      <div id="area-pick-last" class="area-pick-last" hidden></div>
+      <div id="area-pick-list" class="login-user-list" role="list"></div>
+      <p class="login-hint" id="area-pick-hint" hidden></p>
+      <p class="help area-pick-help" id="area-pick-help">
+        Your assigned cells come from the roster. Admin can see the full plant without this step.
+      </p>
+    </div>
+  </section>
+
+  <!-- MAP HOME -->
+  <section id="view-map" class="view" aria-label="Shop floor map">
+    <div class="map-wrap">
+      <div id="area-lock-bar" class="area-lock-bar" hidden>
+        <span class="area-lock-label" id="area-lock-label">Area locked</span>
+        <div class="area-lock-actions">
+          <button type="button" class="btn btn-primary area-lock-stations" id="btn-open-stations" hidden>
+            Open stations
+          </button>
+          <button type="button" class="btn btn-ghost area-lock-back-map" id="btn-back-area-map" hidden>
+            Area map
+          </button>
+          <button type="button" class="btn btn-ghost area-lock-change" id="btn-change-area">Change area</button>
+        </div>
+      </div>
+      <p class="map-hint" id="shop-map-note">Tap a cell (e.g. ASM55) — that crop becomes the directory</p>
+      <!-- O4: area-mode tool tray — always available when place lock is set (map or hub) -->
+      <div id="map-area-tray" class="map-area-tray" hidden aria-label="Area tools">
+        <div class="map-area-tray-head">
+          <span class="map-area-tray-title" id="map-area-tray-title">Area tools</span>
+          <button type="button" class="btn btn-ghost map-area-tray-hub" id="btn-map-area-hub">Open hub</button>
+        </div>
+        <div id="map-area-tool-grid" class="map-area-tool-grid" role="toolbar"></div>
+      </div>
+      <div id="seed-banner" class="seed-banner" hidden>
+        <strong id="seed-banner-title">Demo map empty:</strong>
+        <span id="seed-banner-text">Load golden path ASM05 or define cells.</span>
+        <button type="button" class="btn btn-primary" id="btn-seed-asm05" style="margin-left:0.5rem;min-height:40px;padding:0.35rem 0.75rem">
+          Load golden path
+        </button>
+      </div>
+
+      <!-- Pinned fixed under app header while defining (follows any scroll) -->
+      <div id="define-dock" class="define-dock" hidden>
+        <div id="define-bar" class="define-bar visible" aria-label="Define cells tools">
+          <div class="define-bar-row">
+            <strong class="define-title" id="define-title">Define cells</strong>
+            <div class="mode-seg" role="group" aria-label="Outline mode">
+              <button type="button" id="mode-trace" aria-pressed="true">Trace</button>
+              <button type="button" id="mode-dots" aria-pressed="false">Dots</button>
+            </div>
+            <button type="button" class="btn btn-ghost" id="btn-exit-define">Exit</button>
+          </div>
+          <p class="help define-hint-line" id="define-hint">Drag to trace outline.</p>
+          <div class="define-bar-row define-actions">
+            <button type="button" class="btn" id="btn-undo-point" disabled>Undo</button>
+            <button type="button" class="btn" id="btn-cancel-draft" disabled>Clear</button>
+            <button type="button" class="btn btn-ghost" id="btn-restore-outline" hidden>
+              Restore
+            </button>
+            <button type="button" class="btn" id="btn-edit-corners" hidden>
+              Edit corners
+            </button>
+            <button type="button" class="btn btn-primary btn-approve" id="btn-close-shape" disabled hidden>
+              Approve cell
+            </button>
+            <button type="button" class="btn btn-primary" id="btn-wtl-approve">
+              WTL approve
+            </button>
+          </div>
+          <div class="vertex-nudge" id="vertex-nudge" hidden>
+            <span class="vertex-nudge-label" id="vertex-nudge-label">Corner</span>
+            <button type="button" class="icon-btn" id="nudge-left" aria-label="Nudge left">←</button>
+            <button type="button" class="icon-btn" id="nudge-up" aria-label="Nudge up">↑</button>
+            <button type="button" class="icon-btn" id="nudge-down" aria-label="Nudge down">↓</button>
+            <button type="button" class="icon-btn" id="nudge-right" aria-label="Nudge right">→</button>
+            <button type="button" class="btn btn-ghost" id="btn-delete-vertex" hidden>Delete corner</button>
+          </div>
+          <p class="define-count" id="define-count" hidden aria-live="polite"></p>
+        </div>
+      </div>
+      <!-- Holds layout space when dock is position:fixed -->
+      <div id="define-dock-spacer" class="define-dock-spacer" hidden aria-hidden="true"></div>
+
+      <div id="map-scroller" class="map-scroller">
+        <div id="map-frame" class="map-frame browse">
+          <img id="floor-img" src="assets/Mockshopfloorlayout.jpg" alt="Shop floor layout" draggable="false" />
+          <svg id="cell-layer" xmlns="http://www.w3.org/2000/svg" aria-hidden="false"></svg>
+          <canvas id="draw-layer" aria-hidden="true"></canvas>
+          <div id="vertex-handles" class="vertex-handles" hidden aria-hidden="true"></div>
+          <!-- M2: station map overlay (grid/list when no station polygons) -->
+          <div id="station-map-layer" class="station-map-layer" hidden aria-label="Station map"></div>
+          <div id="map-filter-flash" class="map-filter-flash" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- M1: sticky filter chrome — always visible; paint-only; never clears place lock -->
+      <div id="map-layer-bar" class="map-layer-bar map-layer-bar--sticky js-map-layer-bar" aria-label="Map filters">
+        <div class="map-layer-active-row">
+          <span id="map-layer-active-pill" class="map-layer-active-pill">Filter · Layout</span>
+          <span class="map-layer-heading map-layer-heading--inline">App filters</span>
+        </div>
+        <div class="map-layer-row">
+          <div id="map-layer-chips" class="map-layer-chips" role="toolbar" aria-label="Heat layers"></div>
+        </div>
+        <div id="map-layer-legend" class="map-layer-legend" aria-live="polite"></div>
+        <p id="map-layer-empty" class="map-layer-empty" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREA DIRECTORY — crop of the defined cell is the app map -->
+  <section id="view-area" class="view" aria-label="Area directory">
+    <div class="area-dir-wrap">
+      <div class="area-dir-bar">
+        <span class="area-dir-label" id="area-dir-label">Directory</span>
+        <div class="area-dir-actions">
+          <button type="button" class="btn btn-primary" id="btn-area-dir-stations">Open stations</button>
+          <button type="button" class="btn btn-ghost" id="btn-area-dir-edit" hidden>Edit outline</button>
+          <button type="button" class="btn btn-ghost" id="btn-area-dir-plant">Plant map</button>
+          <button type="button" class="btn btn-ghost" id="btn-area-dir-change">Change area</button>
+        </div>
+      </div>
+      <p class="map-hint area-dir-sentence" id="area-dir-hint" aria-live="polite" aria-atomic="true">Map is the directory — apps live in the side rails</p>
+      <div id="area-dir-station-approve" class="area-dir-approve" hidden></div>
+      <div class="area-dir-body">
+        <aside id="area-dir-rail-start" class="area-dir-rail area-dir-rail-start" aria-label="Apps left"></aside>
+        <div id="area-dir-stage" class="area-dir-stage">
+          <canvas id="area-dir-canvas" aria-label="Zoomed cell map"></canvas>
+          <div id="area-dir-stations" class="area-dir-stations" role="list" aria-label="Stations in this area"></div>
+          <div class="map-filter-flash area-dir-filter-flash" aria-hidden="true"></div>
+        </div>
+        <aside id="area-dir-rail-end" class="area-dir-rail area-dir-rail-end" aria-label="Apps right"></aside>
+      </div>
+      <!-- D0: same diagnostic filter as plant map (paint only; never clears place lock) -->
+      <div id="area-dir-layer-bar" class="map-layer-bar map-layer-bar--twin js-map-layer-bar" aria-label="Map filters">
+        <div class="map-layer-active-row">
+          <span class="map-layer-active-pill">Filter · Layout</span>
+          <span class="map-layer-heading map-layer-heading--inline">App filters</span>
+        </div>
+        <div class="map-layer-row">
+          <div class="map-layer-chips" role="toolbar" aria-label="Heat layers"></div>
+        </div>
+        <div class="map-layer-legend" aria-live="polite"></div>
+        <p class="map-layer-empty" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATION PAGE — methods at this station (H2/H3; not CSS zoom) -->
+  <section id="view-station" class="view" aria-label="Station">
+    <div class="station-page-wrap">
+      <div class="area-dir-bar">
+        <span class="area-dir-label" id="station-page-label">Station</span>
+        <div class="area-dir-actions">
+          <button type="button" class="btn btn-primary" id="btn-station-page-back">Stations</button>
+          <button type="button" class="btn btn-ghost" id="btn-station-page-area">Area crop</button>
+        </div>
+      </div>
+      <p class="map-hint" id="station-page-hint">TimeTrack methods at this station</p>
+      <div id="station-page-wtl" class="area-dir-approve" hidden></div>
+      <div id="station-page-methods" class="station-page-methods" role="list"></div>
+      <div id="station-page-layer-bar" class="map-layer-bar map-layer-bar--twin js-map-layer-bar" aria-label="Map filters">
+        <div class="map-layer-active-row">
+          <span class="map-layer-active-pill">Filter · Layout</span>
+          <span class="map-layer-heading map-layer-heading--inline">App filters</span>
+        </div>
+        <div class="map-layer-row">
+          <div class="map-layer-chips" role="toolbar" aria-label="Heat layers"></div>
+        </div>
+        <div class="map-layer-legend" aria-live="polite"></div>
+        <p class="map-layer-empty" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CELL HUB (golden path home base) -->
+  <section id="view-hub" class="view" aria-label="Cell hub">
+    <div class="hub-wrap">
+      <div class="context-chip" id="hub-chip">Area</div>
+      <h1 class="hub-title" id="hub-title">Area</h1>
+      <p class="hub-sub" id="hub-sub">Golden path: TimeTrack → Staff stations → 5S → M.O.M. Always return here.</p>
+
+      <div class="pulse-row" id="hub-pulse" aria-label="Cell pulse"></div>
+
+      <h2 class="hub-section-title">Available Staff</h2>
+      <div id="hub-available-staff" class="hub-available-staff"></div>
+
+      <h2 class="hub-section-title">Tools</h2>
+      <div class="tool-grid" id="tool-grid"></div>
+
+      <h2 class="hub-section-title">Stations snapshot</h2>
+      <div class="station-snap" id="hub-station-snap"></div>
+    </div>
+  </section>
+
+  <!-- OPSMAP STAFFING -->
+  <section id="view-staff" class="view" aria-label="OpsMap staffing">
+    <div class="hub-wrap">
+      <div class="context-chip" id="staff-chip">Staffing</div>
+      <h1 class="hub-title" id="staff-title">Staff stations</h1>
+      <p class="hub-sub">
+        Set <strong>available headcount</strong>, then demand → ops needed → place.
+        Balance shows available vs required for the whole cell.
+      </p>
+      <div id="staff-available" class="staff-available" aria-label="Available staff"></div>
+      <div id="staff-stations" class="staff-stations"></div>
+      <div class="row-actions" style="margin-top:1rem">
+        <button type="button" class="btn" id="btn-add-station">+ Add station</button>
+        <button type="button" class="btn btn-primary" id="btn-staff-done">Done · back to cell hub</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN MODAL -->
+  <div id="admin-modal" class="modal-root" role="dialog" aria-modal="true" aria-labelledby="admin-title">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h2 id="admin-title">Admin · Floor settings</h2>
+          <p id="admin-subtitle">Swap the home map image and manage cell outlines.</p>
+        </div>
+        <button type="button" class="icon-btn" id="btn-close-admin" aria-label="Close">✕</button>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" id="tab-phone" aria-selected="false">Phone</button>
+        <button type="button" role="tab" id="tab-floor" aria-selected="true">Floor plan</button>
+        <button type="button" role="tab" id="tab-cells" aria-selected="false">Cells</button>
+        <button type="button" role="tab" id="tab-people" aria-selected="false">People</button>
+        <button type="button" role="tab" id="tab-data" aria-selected="false">Data</button>
+      </div>
+
+      <div id="panel-phone" class="tab-panel" role="tabpanel">
+        <p class="help" style="margin-top:0">
+          Short window on the floor: copy the LAN URL, hard-refresh stale JS, lock this phone to a cell crop.
+          Use <strong>http://</strong> (not https). If Safari spins, the Mac firewall may be blocking Homebrew Python — System Settings → Network → Firewall → Options → allow Python.
+          Never Architecture Map <code>:8768</code>.
+        </p>
+        <div class="field">
+          <label>Recommended URL (copy this)</label>
+          <code class="field-url" id="field-lan-url">…</code>
+          <p class="help" id="field-lan-hint"></p>
+          <p class="help" id="field-lan-home" hidden></p>
+          <p class="help" id="field-lan-guest" hidden></p>
+        </div>
+        <div class="row-actions" style="flex-wrap:wrap;margin-bottom:0.85rem">
+          <button type="button" class="btn btn-primary" id="btn-field-copy">Copy URL</button>
+          <button type="button" class="btn" id="btn-field-refresh">Hard refresh</button>
+        </div>
+        <h3 class="data-section-title">Lock in this device</h3>
+        <p class="help" id="field-lock-status">Not locked — plant map first, then tap a cell.</p>
+        <div class="row-actions" style="flex-wrap:wrap;margin-bottom:0.85rem">
+          <button type="button" class="btn btn-primary" id="btn-field-lock">Lock in current cell</button>
+          <button type="button" class="btn" id="btn-field-asm55">Jump · ASM55 crop</button>
+          <button type="button" class="btn btn-ghost" id="btn-field-unlock">Unlock</button>
+        </div>
+        <h3 class="data-section-title">Demo reset</h3>
+        <div class="row-actions" style="flex-wrap:wrap">
+          <button type="button" class="btn" id="btn-field-reset-demo">Reset this demo</button>
+          <button type="button" class="btn btn-ghost" id="btn-field-sign-out">Sign out</button>
+        </div>
+      </div>
+
+      <div id="panel-floor" class="tab-panel active" role="tabpanel">
+        <div class="field">
+          <label for="plant-name-input">Plant / map name</label>
+          <input type="text" id="plant-name-input" maxlength="80" placeholder="Plant Floor" autocomplete="off" />
+        </div>
+
+        <p class="help">
+          Home page shows this layout. Upload a new image anytime (PNG/JPG). Cell outlines use percent coordinates so they stay aligned when the screen size changes — re-draw if you change to a very different plan.
+        </p>
+
+        <img id="floor-preview" class="preview-thumb" src="assets/Mockshopfloorlayout.jpg" alt="Current floor plan preview" />
+
+        <div class="field">
+          <label for="floor-file">Replace floor plan image</label>
+          <input type="file" id="floor-file" accept="image/*" />
+        </div>
+
+        <div class="row-actions">
+          <button type="button" class="btn" id="btn-reset-floor">Reset to default mock</button>
+        </div>
+      </div>
+
+      <div id="panel-cells" class="tab-panel" role="tabpanel">
+        <p class="help">
+          <strong>New cell:</strong> Trace (drag) or Dots (tap corners) → Approve.<br />
+          <strong>Edit outline:</strong> use <em>Edit outline</em> on a defined area below, or turn on Define (header) and tap an existing cell on the map.<br />
+          Name, stations, and staffing stay when you only re-draw the shape.
+        </p>
+        <div class="row-actions" style="margin-bottom:0.85rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary" id="btn-start-define-from-admin">+ New cell on map</button>
+          <button type="button" class="btn" id="btn-edit-outlines-from-admin">Edit outlines on map</button>
+          <button type="button" class="btn btn-danger" id="btn-clear-cells">Clear all cells</button>
+        </div>
+        <h3 class="data-section-title">Defined areas</h3>
+        <ul class="cell-list" id="admin-cell-list"></ul>
+      </div>
+
+      <!-- Auth D: People / roster assignment -->
+      <div id="panel-people" class="tab-panel" role="tabpanel">
+        <p class="help" style="margin-top:0">
+          Mock roster for this workspace. Assign TMOs and operators to map cells.
+          Changes apply after the person <strong>signs in again</strong> (or soft-refresh session if still signed in as them — re-sign recommended).
+          <strong class="text-real">Real Test</strong> does not auto-seed fiction roster.
+        </p>
+        <div class="row-actions" style="margin-bottom:0.85rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary" id="btn-people-add">+ Add person</button>
+          <button type="button" class="btn" id="btn-people-seed-demo">Reset demo roster</button>
+        </div>
+        <ul class="people-list" id="people-list" aria-label="Roster"></ul>
+        <div id="people-editor" class="people-editor" hidden>
+          <h3 class="data-section-title" id="people-editor-title">Edit person</h3>
+          <div class="field">
+            <label for="people-name">Display name</label>
+            <input type="text" id="people-name" maxlength="60" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="people-role">Role</label>
+            <select id="people-role" class="field-select">
+              <option value="operator">Operator</option>
+              <option value="tmo">TMO</option>
+              <option value="wtl">WTL</option>
+              <option value="tech">Tech</option>
+              <option value="manager">Manager</option>
+              <option value="admin">Admin</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="people-pin">PIN (pilot · default 0000)</label>
+            <input type="text" id="people-pin" maxlength="8" inputmode="numeric" value="0000" autocomplete="off" />
+          </div>
+          <label class="check-row" style="margin-bottom:0.65rem">
+            <input type="checkbox" id="people-all-cells" />
+            All cells (admin-style plant roam)
+          </label>
+          <fieldset class="people-cells-fieldset" id="people-cells-fieldset">
+            <legend>Assigned cells</legend>
+            <div id="people-cells-checkboxes" class="people-cells-checkboxes"></div>
+          </fieldset>
+          <div class="row-actions" style="margin-top:0.85rem;flex-wrap:wrap">
+            <button type="button" class="btn btn-primary" id="btn-people-save">Save person</button>
+            <button type="button" class="btn" id="btn-people-cancel">Cancel</button>
+            <button type="button" class="btn btn-danger" id="btn-people-delete" hidden>Delete</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-data" class="tab-panel" role="tabpanel">
+        <p class="help" style="margin-top:0">
+          <strong>Demo</strong> workspaces simulate the golden path (default).
+          <strong class="text-real">Real Test</strong> is isolated plant data — never mixed with demos.
+          You can keep <em>multiple demos</em> and switch anytime.
+        </p>
+
+        <h3 class="data-section-title">Tester demo rack</h3>
+        <div id="demo-rack" class="demo-rack" role="group" aria-label="Four named demos"></div>
+        <div class="field">
+          <label for="workspace-select">Active workspace</label>
+          <select id="workspace-select" class="field-select"></select>
+        </div>
+
+        <div id="workspace-meta" class="workspace-meta" aria-live="polite"></div>
+
+        <div class="row-actions" style="margin-bottom:0.85rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary" id="btn-ws-new-demo">+ New demo</button>
+          <button type="button" class="btn" id="btn-ws-duplicate">Duplicate current</button>
+          <button type="button" class="btn" id="btn-ws-rename">Rename</button>
+          <button type="button" class="btn btn-danger" id="btn-ws-delete">Delete demo</button>
+        </div>
+
+        <h3 class="data-section-title">Scenarios &amp; packs</h3>
+        <div class="row-actions" style="margin-bottom:0.85rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary" id="btn-ws-load-golden">Load golden path · ASM05</button>
+          <button type="button" class="btn" id="btn-ws-reset-demo">Reset this demo</button>
+        </div>
+        <p class="help">
+          Load / reset applies only to the <strong>current demo</strong>. Real Test is never auto-seeded.
+        </p>
+
+        <h3 class="data-section-title">Tool open (navigation)</h3>
+        <label class="check-row" style="margin-bottom:0.85rem">
+          <input type="checkbox" id="pref-open-new-tab" />
+          Open tools in a <strong>new tab</strong> (desk demos · postMessage staffing rates).
+          Default is <strong>same tab</strong> — use each app’s <em>OpsHub home</em> to return.
+          Long-press / right-click a tool card also opens a new tab once.
+        </label>
+
+        <h3 class="data-section-title">Import / export</h3>
+        <div class="row-actions" style="margin-bottom:0.65rem;flex-wrap:wrap">
+          <button type="button" class="btn" id="btn-ws-export">Export workspace JSON</button>
+          <button type="button" class="btn" id="btn-ws-restore-export">Restore last export</button>
+          <label class="btn" style="cursor:pointer;display:inline-flex;align-items:center">
+            Import pack / workspace
+            <input type="file" id="ws-import-file" accept="application/json,.json" hidden />
+          </label>
+        </div>
+        <label class="check-row">
+          <input type="checkbox" id="ws-import-real-test" />
+          Allow import to overwrite <strong>Real Test</strong> (dangerous — confirm again)
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth E: notification inbox drawer -->
+  <div id="notif-drawer" class="notif-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="notif-drawer-title">
+    <div class="notif-drawer-panel">
+      <div class="notif-drawer-head">
+        <h2 id="notif-drawer-title">Notifications</h2>
+        <div class="row-actions" style="gap:0.35rem">
+          <button type="button" class="btn btn-ghost" id="btn-notif-mark-all">Mark all read</button>
+          <button type="button" class="icon-btn" id="btn-close-notif" aria-label="Close">✕</button>
+        </div>
+      </div>
+      <p class="help notif-drawer-help" id="notif-drawer-help">
+        Cell-scoped inbox for this workspace. New M.O.M. issues and access requests land here for assigned TMOs.
+      </p>
+      <div id="notif-list" class="notif-list" role="list"></div>
+      <div class="row-actions notif-drawer-actions" style="flex-wrap:wrap;margin-top:0.75rem">
+        <button type="button" class="btn" id="btn-notif-seed-demo">Seed demo notifs</button>
+        <button type="button" class="btn btn-ghost" id="btn-notif-clear">Clear all</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAME PROMPT -->
+  <div id="name-prompt" class="prompt-overlay" role="dialog" aria-modal="true" aria-labelledby="name-prompt-title">
+    <div class="prompt-card">
+      <h3 id="name-prompt-title">Name this cell</h3>
+      <div class="field" style="margin:0">
+        <label for="cell-name-input" class="sr-only">Cell name</label>
+        <input type="text" id="cell-name-input" maxlength="60" placeholder="e.g. Assembly Cells" autocomplete="off" />
+      </div>
+      <div class="prompt-actions">
+        <button type="button" class="btn btn-ghost" id="btn-cancel-name">Cancel</button>
+        <button type="button" class="btn btn-primary" id="btn-confirm-name">Solidify</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="bug-modal" class="prompt-overlay" role="dialog" aria-modal="true" aria-labelledby="bug-modal-title">
+    <div class="prompt-card">
+      <h3 id="bug-modal-title">Report bug</h3>
+      <p class="help" style="margin-top:0">Goes to AppHub bugs (OpsHub Floor). Open, advance, or close them later at :8767 — not M.O.M., not Arch Map.</p>
+      <div class="field">
+        <label for="bug-kind">Kind</label>
+        <select id="bug-kind" class="field-select">
+          <option value="bug">Bug</option>
+          <option value="confusing">Confusing</option>
+          <option value="idea">Idea</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="bug-message">What happened</label>
+        <textarea id="bug-message" rows="4" maxlength="2000" placeholder="What you expected vs what you saw"></textarea>
+      </div>
+      <div class="row-actions" style="flex-wrap:wrap">
+        <button type="button" class="btn btn-primary" id="btn-bug-submit">Send to AppHub</button>
+        <button type="button" class="btn" id="btn-bug-cancel">Cancel</button>
+        <a class="btn" href="http://127.0.0.1:8767/?bugs=1&amp;app=opshub-floor" target="_blank" rel="noopener">Open AppHub bugs</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="opshub.js"></script>
+</body>
+</html>
